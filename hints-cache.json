@@ -1,7 +1,7 @@
 {
-  "lastBlock": 28181102,
-  "lastPbtId": 786,
-  "updatedAt": "2026-11-29T14:32:48.139Z",
+  "lastBlock": 28181290,
+  "lastPbtId": 787,
+  "updatedAt": "2026-11-29T15:04:51.535Z",
   "pbts": {
     "1": {
       "nextTriggerPrice": "336028755391687200",
@@ -3932,6 +3932,11 @@
       "nextTriggerPrice": "341434468081184430",
       "pbcLocked": "43869234211269614717",
       "payoutAddress": "0xcdf650a56e425784efefb02177978494c4fc1651"
+    },
+    "787": {
+      "nextTriggerPrice": "331123126543094910",
+      "pbcLocked": "1123206181229151367467",
+      "payoutAddress": "0xf65db02ca9ccfdd25ebdb516b581951793e9db15"
     }
   }
 }
