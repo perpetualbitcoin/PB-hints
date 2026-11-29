@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T02:34:32.260Z",
-  "blockNumber": 28176933,
+  "generatedAt": "2026-11-29T03:01:37.293Z",
+  "blockNumber": 28177087,
   "rowCount": 786,
-  "source": "incremental",
+  "source": "full-rescan",
   "dataUrl": "https://raw.githubusercontent.com/perpetualbitcoin/PB-hints/main/hints-latest.json.gz",
   "mirrorUrl": "https://cdn.jsdelivr.net/gh/perpetualbitcoin/PB-hints@main/hints-latest.json.gz"
 }
