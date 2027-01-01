@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T03:06:34.862Z",
-  "blockNumber": 28452340,
+  "generatedAt": "2027-01-01T03:35:10.764Z",
+  "blockNumber": 28452508,
   "rowCount": 788,
   "source": "incremental",
   "dataUrl": "https://raw.githubusercontent.com/perpetualbitcoin/PB-hints/main/hints-latest.json.gz",
